@@ -1,0 +1,5 @@
+
+Original Point: (10.0, 20.0)
+Translated Point: (15.0, 23.0)
+Scaled Point: (20.0, 40.0)
+Original Point After Operations: (10.0, 20.0)
